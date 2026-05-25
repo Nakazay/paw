@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Someone Special</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: white;
+      overflow: hidden;
+    }
+
+    .card {
+      width: 350px;
+      padding: 30px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(10px);
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      animation: fadeIn 1.2s ease;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #d1d5db;
+      margin-bottom: 25px;
+    }
+
+    button {
+      padding: 12px 22px;
+      border: none;
+      border-radius: 12px;
+      background: white;
+      color: #0f172a;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    .note {
+      margin-top: 20px;
+      font-size: 13px;
+      color: #94a3b8;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Hey You ✨</h1>
+    <p>
+      happy 4 month sayang 🤍
+ngga kerasa ya kita udah sejauh ini. mungkin buat orang lain 4 bulan itu bentar, tapi buat aku banyak banget hal yang udah kita lewatin bareng. dari yang receh, random, bikin ketawa, sampe yang bikin capek pikiran juga. and somehow, kita masih di sini. masih sama-sama milih buat stay.
+
+aku cuma mau bilang makasih. makasih udah jadi bagian paling nyaman di hari-hari aku. thank you for always trying, always listening, dan selalu ada meskipun kadang kita sama-sama keras kepala. aku tau hubungan ga selalu perfect, but i like us. i like the way we understand each other little by little.
+
+kadang aku emang ga selalu bisa nunjukin semuanya lewat kata-kata, tapi honestly, kehadiran kamu tuh ngaruh banget buat aku. kamu bikin
+    </p>
+
+    <button onclick="playMusic()">Play Music</button>
+
+    <div class="note">
+      Ganti link lagu di bagian &lt;audio&gt; sesuai lagu favorit kalian.
+    </div>
+  </div>
+
+  <audio id="music">
+    <source src="https://files.catbox.moe/8lq2xk.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const music = document.getElementById('music');
+
+    function playMusic() {
+      if (music.paused) {
+        music.play();
+        document.querySelector('button').innerText = 'Pause Music';
+      } else {
+        music.pause();
+        document.querySelector('button').innerText = 'Play Music';
+      }
+    }
+  </script>
+
+</body>
+</html>
